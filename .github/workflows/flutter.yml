@@ -42,6 +42,17 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
+      # Gradle's on-demand NDK download can arrive corrupted; install it up
+      # front with retries. Version matches Flutter 3.50.0's default ndkVersion.
+      - name: Install Android NDK
+        run: |
+          NDK=28.2.13676358
+          for attempt in 1 2 3; do
+            yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "ndk;$NDK" > /dev/null && break
+            echo "NDK install attempt $attempt failed; retrying"
+            sleep 15
+          done
+          test -f "$ANDROID_HOME/ndk/$NDK/source.properties"
       - name: Build release APK
         run: |
           set -o pipefail

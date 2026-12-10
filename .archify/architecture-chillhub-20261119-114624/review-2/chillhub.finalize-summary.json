@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\architecture-chillhub-20261119-114624\\candidate.json",
+    "sha256": "cbb4abd22dfc2d4c8530a7b02c41a704485d26bbc10b4b016fd184116d4a2145",
+    "bytes": 9279
+  },
+  "artifact": {
+    "path": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\architecture-chillhub-20261119-114624\\chillhub.html",
+    "sha256": "71f5c38de599f702e2bd06e52a8e87b3f6dd3bc85460c33a7276167f1f5639e8",
+    "bytes": 854238
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [
+    {
+      "code": "i18n/locale-fallback",
+      "severity": "warning",
+      "message": "meta.locale \"vi\" has no bundled catalog and no usable meta.translations; the Viewer chrome and <html lang> fall back to English.",
+      "subject": {
+        "diagramType": "architecture",
+        "path": "/meta/locale"
+      },
+      "evidence": {
+        "locale": "vi",
+        "bundledLocales": [
+          "en",
+          "zh-CN",
+          "zh-TW",
+          "es",
+          "ko",
+          "ar"
+        ]
+      },
+      "supportedFixes": [
+        "Supply meta.translations for this locale.",
+        "Use a bundled locale: en, zh-CN, zh-TW, es, ko, ar."
+      ]
+    }
+  ],
+  "diagnosticSummary": {
+    "total": 1,
+    "shown": 1,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\architecture-chillhub-20261119-114624\\review-2\\chillhub.finalize.json",
+    "summaryReceipt": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\architecture-chillhub-20261119-114624\\review-2\\chillhub.finalize-summary.json",
+    "browserCheckReceipt": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\architecture-chillhub-20261119-114624\\review-2\\chillhub.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.2.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-11-19T04:47:23.885Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 4747,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  },
+  "visualReviewRecommendation": {
+    "action": "inspect-route-readability",
+    "signals": {
+      "resolvedCrossovers": 1,
+      "routesOverSuggestedBends": 2
+    },
+    "reason": "Automated gates passed, but crossings or detours still need perceptual review before claiming visual quality.",
+    "affectedRoutes": {
+      "crossings": [
+        {
+          "left": {
+            "id": "ui-app",
+            "from": "ui",
+            "to": "app",
+            "label": "Đọc / cập nhật",
+            "collectionIndex": 0,
+            "artifactIndex": 1
+          },
+          "right": {
+            "id": "media-assets",
+            "from": "media",
+            "to": "assets",
+            "label": "Đọc audio",
+            "collectionIndex": 8,
+            "artifactIndex": 9
+          },
+          "point": [
+            397,
+            278
+          ]
+        }
+      ],
+      "detours": [
+        {
+          "relationship": {
+            "id": "media-assets",
+            "from": "media",
+            "to": "assets",
+            "label": "Đọc audio",
+            "collectionIndex": 8,
+            "artifactIndex": 9
+          },
+          "bends": 4,
+          "stretch": 1
+        },
+        {
+          "relationship": {
+            "id": "proxy-publisher",
+            "from": "proxy",
+            "to": "publisher",
+            "label": "HTTPS giới hạn",
+            "collectionIndex": 11,
+            "artifactIndex": 12
+          },
+          "bends": 3,
+          "stretch": 1.289
+        }
+      ],
+      "truncated": false
+    },
+    "hints": [
+      "ui → app crosses media → assets: move the node of whichever is a branch, return, or second entrance to the other side of the main path, so that relationship runs through an empty corridor.",
+      "media → assets needs 4 bends: move node media or assets so they share a row or column with matching centers, or sit diagonally with a clear corner.",
+      "proxy → publisher needs 3 bends: move node proxy or publisher so they share a row or column with matching centers, or sit diagonally with a clear corner."
+    ],
+    "repair": "Trace these relationships at the desktop viewport. For Architecture, use references/architecture-layout-repair.md: reflow a blocked main path or tangled connected scene, and repair an isolated defect locally only when the surrounding composition is accepted. Preserve all semantic content and user-fixed geometry. Rerun finalize once after the edit."
+  }
+}

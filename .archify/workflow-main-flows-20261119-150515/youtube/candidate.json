@@ -1,0 +1,203 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "01 · User flow xem YouTube",
+    "locale": "vi",
+    "output": ".archify/workflow-main-flows-20261119-150515/youtube/youtube.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "https://github.com/murkyeyes/ChillHub.git",
+      "revision": "4930f003673f4c2edd559b0b21ecd47d78c2140e",
+      "link_mode": "local-only"
+    }
+  },
+  "lanes": [
+    {
+      "id": "main",
+      "label": "Luồng chính →"
+    },
+    {
+      "id": "option",
+      "label": "Nhánh bổ sung"
+    }
+  ],
+  "mainPath": [
+    "step0",
+    "step1",
+    "step2",
+    "step3",
+    "step4",
+    "step5"
+  ],
+  "nodes": [
+    {
+      "id": "step0",
+      "lane": "main",
+      "col": 0,
+      "type": "frontend",
+      "label": "Mở tab Video",
+      "sublabel": "Từ thanh điều hướng",
+      "sources": [
+        {
+          "path": "lib/ui/shell.dart",
+          "line": 76,
+          "end_line": 94
+        }
+      ]
+    },
+    {
+      "id": "step1",
+      "lane": "main",
+      "col": 1,
+      "type": "frontend",
+      "label": "Chọn video",
+      "sublabel": "Duyệt danh sách / bộ lọc",
+      "sources": [
+        {
+          "path": "lib/ui/media_screens.dart",
+          "line": 15,
+          "end_line": 73
+        }
+      ]
+    },
+    {
+      "id": "step2",
+      "lane": "main",
+      "col": 2,
+      "type": "frontend",
+      "label": "Mở trình phát",
+      "sublabel": "Nhạc đang nghe tạm dừng",
+      "sources": [
+        {
+          "path": "lib/ui/media_screens.dart",
+          "line": 101,
+          "end_line": 123
+        }
+      ]
+    },
+    {
+      "id": "step3",
+      "lane": "main",
+      "col": 3,
+      "type": "frontend",
+      "label": "Bấm phát",
+      "sublabel": "Dùng điều khiển YouTube",
+      "sources": [
+        {
+          "path": "lib/ui/media_screens.dart",
+          "line": 129,
+          "end_line": 145
+        }
+      ]
+    },
+    {
+      "id": "step4",
+      "lane": "main",
+      "col": 4,
+      "type": "frontend",
+      "label": "Xem video",
+      "sublabel": "Tua · dừng · toàn màn hình",
+      "sources": [
+        {
+          "path": "lib/ui/media_screens.dart",
+          "line": 109,
+          "end_line": 136
+        }
+      ]
+    },
+    {
+      "id": "step5",
+      "lane": "main",
+      "col": 5,
+      "type": "frontend",
+      "label": "Rời màn hình",
+      "sublabel": "Đóng player; nền thì dừng",
+      "sources": [
+        {
+          "path": "lib/ui/media_screens.dart",
+          "line": 155,
+          "end_line": 170
+        }
+      ]
+    },
+    {
+      "id": "option",
+      "lane": "option",
+      "col": 3,
+      "type": "frontend",
+      "label": "Video không mở",
+      "sublabel": "Thử lại hoặc Mở YouTube",
+      "sources": [
+        {
+          "path": "lib/ui/media_screens.dart",
+          "line": 173,
+          "end_line": 221
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "path0",
+      "from": "step0",
+      "to": "step1",
+      "role": "main",
+      "variant": "emphasis"
+    },
+    {
+      "id": "path1",
+      "from": "step1",
+      "to": "step2",
+      "role": "main",
+      "variant": "emphasis"
+    },
+    {
+      "id": "path2",
+      "from": "step2",
+      "to": "step3",
+      "role": "main",
+      "variant": "emphasis"
+    },
+    {
+      "id": "path3",
+      "from": "step3",
+      "to": "step4",
+      "role": "main",
+      "variant": "emphasis"
+    },
+    {
+      "id": "path4",
+      "from": "step4",
+      "to": "step5",
+      "role": "main",
+      "variant": "emphasis"
+    },
+    {
+      "id": "optional-path",
+      "from": "step2",
+      "to": "option",
+      "role": "branch",
+      "label": "Lỗi tải"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Cách sử dụng",
+      "items": [
+        "Cần Internet; không tải video hay tách audio.",
+        "Lịch sử được ghi khi video thực sự chuyển sang trạng thái phát.",
+        "Nhánh lỗi kết thúc ở lựa chọn phục hồi: Thử lại tải lại player; Mở YouTube chuyển sang ứng dụng ngoài."
+      ]
+    },
+    {
+      "dot": "slate",
+      "title": "Phạm vi",
+      "items": [
+        "Sơ đồ hành trình người dùng theo mã hiện tại, sau onboarding. Nút viewer dùng tiếng Anh.",
+        "Dẫn chứng là bản chụp nguồn cục bộ đi kèm; repo gốc chưa có commit. Không phải chứng nhận nghiệm thu runtime."
+      ]
+    }
+  ]
+}

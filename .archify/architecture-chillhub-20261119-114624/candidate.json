@@ -1,0 +1,399 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "ChillHub — Kiến trúc ứng dụng hiện tại",
+    "locale": "vi",
+    "output": ".archify/architecture-chillhub-20261119-114624/chillhub.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "https://github.com/murkyeyes/ChillHub.git",
+      "revision": "0600cf53bc2a82ccdc559db942d6fbad5c8008e2",
+      "link_mode": "local-only"
+    }
+  },
+  "components": [
+    {
+      "id": "ui",
+      "type": "frontend",
+      "label": "Giao diện Flutter",
+      "sublabel": "5 tab · Provider · Material 3",
+      "pos": [
+        40,
+        240
+      ],
+      "size": [
+        210,
+        76
+      ],
+      "sources": [
+        {
+          "path": "lib/ui/shell.dart",
+          "line": 12,
+          "end_line": 34
+        },
+        {
+          "path": "lib/ui/shell.dart",
+          "line": 76,
+          "end_line": 90
+        },
+        {
+          "path": "lib/main.dart",
+          "line": 33,
+          "end_line": 64
+        }
+      ]
+    },
+    {
+      "id": "app",
+      "type": "backend",
+      "label": "AppController",
+      "sublabel": "ChangeNotifier · trạng thái ứng dụng",
+      "pos": [
+        400,
+        240
+      ],
+      "size": [
+        210,
+        76
+      ],
+      "sources": [
+        {
+          "path": "lib/app/app_controller.dart",
+          "line": 8,
+          "end_line": 21
+        },
+        {
+          "path": "lib/app/app_controller.dart",
+          "line": 36,
+          "end_line": 81
+        },
+        {
+          "path": "lib/app/app_controller.dart",
+          "line": 108,
+          "end_line": 148
+        }
+      ]
+    },
+    {
+      "id": "domain",
+      "type": "backend",
+      "label": "Quy tắc miền",
+      "sublabel": "Model · xếp hạng · kiểm tra dữ liệu",
+      "pos": [
+        760,
+        240
+      ],
+      "size": [
+        210,
+        76
+      ],
+      "sources": [
+        {
+          "path": "lib/domain/models.dart",
+          "line": 7,
+          "end_line": 99
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "type": "backend",
+      "label": "Điều phối media",
+      "sublabel": "PlaybackController + VideoScreen",
+      "pos": [
+        40,
+        460
+      ],
+      "size": [
+        210,
+        76
+      ],
+      "sources": [
+        {
+          "path": "lib/playback/playback_controller.dart",
+          "line": 110,
+          "end_line": 157
+        },
+        {
+          "path": "lib/playback/playback_controller.dart",
+          "line": 228,
+          "end_line": 249
+        },
+        {
+          "path": "lib/ui/media_screens.dart",
+          "line": 85,
+          "end_line": 140
+        }
+      ]
+    },
+    {
+      "id": "db",
+      "type": "database",
+      "label": "AppDatabase / SQLite",
+      "sublabel": "Android: sqflite · Web: WASM",
+      "pos": [
+        400,
+        460
+      ],
+      "size": [
+        210,
+        76
+      ],
+      "sources": [
+        {
+          "path": "lib/data/database.dart",
+          "line": 5,
+          "end_line": 51
+        },
+        {
+          "path": "lib/main.dart",
+          "line": 13,
+          "end_line": 16
+        },
+        {
+          "path": "README.md",
+          "line": 28,
+          "end_line": 28
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "type": "backend",
+      "label": "NewsRepository",
+      "sublabel": "RSS XML · trích lược HTML · cache",
+      "pos": [
+        760,
+        460
+      ],
+      "size": [
+        210,
+        76
+      ],
+      "sources": [
+        {
+          "path": "lib/data/news_repository.dart",
+          "line": 21,
+          "end_line": 74
+        },
+        {
+          "path": "lib/data/news_repository.dart",
+          "line": 117,
+          "end_line": 148
+        }
+      ]
+    },
+    {
+      "id": "youtube",
+      "type": "external",
+      "label": "YouTube",
+      "sublabel": "Video / MV qua IFrame",
+      "pos": [
+        40,
+        680
+      ],
+      "size": [
+        210,
+        76
+      ],
+      "sources": [
+        {
+          "path": "lib/ui/media_screens.dart",
+          "line": 100,
+          "end_line": 140
+        }
+      ]
+    },
+    {
+      "id": "assets",
+      "type": "database",
+      "label": "Tài nguyên đóng gói",
+      "sublabel": "catalog.json · 12 audio WAV",
+      "pos": [
+        400,
+        60
+      ],
+      "size": [
+        210,
+        76
+      ],
+      "sources": [
+        {
+          "path": "lib/app/app_controller.dart",
+          "line": 36,
+          "end_line": 42
+        },
+        {
+          "path": "lib/playback/playback_controller.dart",
+          "line": 130,
+          "end_line": 150
+        }
+      ]
+    },
+    {
+      "id": "proxy",
+      "type": "backend",
+      "label": "Gateway Python (dev)",
+      "sublabel": "127.0.0.1:8081 · giới hạn nguồn",
+      "pos": [
+        760,
+        680
+      ],
+      "size": [
+        210,
+        76
+      ],
+      "sources": [
+        {
+          "path": "tool/rss_proxy.py",
+          "line": 7,
+          "end_line": 57
+        }
+      ]
+    },
+    {
+      "id": "publisher",
+      "type": "external",
+      "label": "VnExpress",
+      "sublabel": "3 feed RSS · phần mở đầu bài",
+      "pos": [
+        1000,
+        680
+      ],
+      "size": [
+        180,
+        76
+      ],
+      "sources": [
+        {
+          "path": "lib/data/news_repository.dart",
+          "line": 15,
+          "end_line": 19
+        },
+        {
+          "path": "tool/rss_proxy.py",
+          "line": 22,
+          "end_line": 43
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "ui-app",
+      "from": "ui",
+      "to": "app",
+      "label": "Đọc / cập nhật"
+    },
+    {
+      "id": "ui-media",
+      "from": "ui",
+      "to": "media",
+      "label": "Phát / dừng"
+    },
+    {
+      "id": "app-domain",
+      "from": "app",
+      "to": "domain",
+      "label": "Xếp hạng"
+    },
+    {
+      "id": "app-db",
+      "from": "app",
+      "to": "db",
+      "label": "Dữ liệu cá nhân"
+    },
+    {
+      "id": "app-news",
+      "from": "app",
+      "to": "news",
+      "label": "Tải / làm mới"
+    },
+    {
+      "id": "app-assets",
+      "from": "app",
+      "to": "assets",
+      "label": "Nạp catalog"
+    },
+    {
+      "id": "media-db",
+      "from": "media",
+      "to": "db",
+      "label": "Lưu phiên nghe"
+    },
+    {
+      "id": "media-youtube",
+      "from": "media",
+      "to": "youtube",
+      "label": "IFrame"
+    },
+    {
+      "id": "media-assets",
+      "from": "media",
+      "to": "assets",
+      "label": "Đọc audio"
+    },
+    {
+      "id": "news-db",
+      "from": "news",
+      "to": "db",
+      "label": "Cache / trích lược"
+    },
+    {
+      "id": "news-proxy",
+      "from": "news",
+      "to": "proxy",
+      "label": "Web + proxyBase"
+    },
+    {
+      "id": "proxy-publisher",
+      "from": "proxy",
+      "to": "publisher",
+      "label": "HTTPS giới hạn"
+    },
+    {
+      "id": "news-publisher",
+      "from": "news",
+      "to": "publisher",
+      "label": "HTTPS trực tiếp*"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Phạm vi và nguồn",
+      "items": [
+        "Kiến trúc logic theo mã hiện tại; không có backend tài khoản riêng.",
+        "Repo gốc chưa có commit: dẫn chứng trỏ bản chụp nguồn đi kèm, không phải commit trên GitHub.",
+        "Prototype design-demos và công cụ sinh tài nguyên không nằm trên luồng chạy app."
+      ]
+    },
+    {
+      "dot": "violet",
+      "title": "Media và vòng đời",
+      "items": [
+        "Mở video sẽ pause audio; phát audio sẽ pause video.",
+        "Phiên nghe được khôi phục ở trạng thái tạm dừng; lưu queue và vị trí vào SQLite.",
+        "Android dùng just_audio_background và audio_session; web không khởi tạo dịch vụ thông báo Android."
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Dữ liệu và truy cập mạng",
+      "items": [
+        "SQLite: content, favorite, history, playlist, playlist_item, preference. Web lưu qua WASM / IndexedDB theo origin.",
+        "* Android gọi VnExpress trực tiếp; web có RSS_PROXY_BASE sẽ đi gateway. Web thiếu cấu hình gọi RSS trực tiếp, có thể bị CORS; không mở rộng trích lược bài.",
+        "Refresh lỗi giữ cache. Trích lược tối đa 3 câu / 120 từ; không phải AI và không lưu toàn bài."
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Giới hạn kiểm chứng",
+      "items": [
+        "Sơ đồ mô tả mã nguồn, không chứng minh Android/APK hoặc bộ test đã đạt.",
+        "Nội dung tiếng Việt; bộ điều khiển viewer dùng tiếng Anh mặc định."
+      ]
+    }
+  ]
+}

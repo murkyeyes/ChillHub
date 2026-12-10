@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "workflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\workflow-main-flows-20261119-150515\\news\\candidate.json",
+    "sha256": "5679e62bc601dcac79178130a7435fd16da0eff17ebe8e2ab3ac427ab46ec8fe",
+    "bytes": 4827
+  },
+  "artifact": {
+    "path": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\workflow-main-flows-20261119-150515\\news\\news.html",
+    "sha256": "7500c1b3c28de8a646d5265dacf7a4d68aecc5bcf4e8f223a6933accc963934a",
+    "bytes": 836697
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [
+    {
+      "code": "i18n/locale-fallback",
+      "severity": "warning",
+      "message": "meta.locale \"vi\" has no bundled catalog and no usable meta.translations; the Viewer chrome and <html lang> fall back to English.",
+      "subject": {
+        "diagramType": "workflow",
+        "path": "/meta/locale"
+      },
+      "evidence": {
+        "locale": "vi",
+        "bundledLocales": [
+          "en",
+          "zh-CN",
+          "zh-TW",
+          "es",
+          "ko",
+          "ar"
+        ]
+      },
+      "supportedFixes": [
+        "Supply meta.translations for this locale.",
+        "Use a bundled locale: en, zh-CN, zh-TW, es, ko, ar."
+      ]
+    }
+  ],
+  "diagnosticSummary": {
+    "total": 1,
+    "shown": 1,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\workflow-main-flows-20261119-150515\\news\\news.finalize.json",
+    "summaryReceipt": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\workflow-main-flows-20261119-150515\\news\\news.finalize-summary.json",
+    "browserCheckReceipt": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\workflow-main-flows-20261119-150515\\news\\news.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.2.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-11-19T04:47:23.885Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 6849,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

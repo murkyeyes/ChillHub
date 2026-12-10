@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "016df448-c6ea-4998-89ef-bf7cb0d8e073",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\workflow-main-flows-20261119-150515\\news\\candidate.json",
+  "output": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\workflow-main-flows-20261119-150515\\news\\news.html",
+  "specification": {
+    "sha256": "5679e62bc601dcac79178130a7435fd16da0eff17ebe8e2ab3ac427ab46ec8fe",
+    "bytes": 4827
+  },
+  "artifact": {
+    "sha256": "7500c1b3c28de8a646d5265dacf7a4d68aecc5bcf4e8f223a6933accc963934a",
+    "bytes": 836697
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "workflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\workflow-main-flows-20261119-150515\\youtube\\candidate.json",
+    "sha256": "71ab7ed41a6f37fb3a5ba8624adde8616d34188f918344b3cdbc0a4922317082",
+    "bytes": 4746
+  },
+  "artifact": {
+    "path": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\workflow-main-flows-20261119-150515\\youtube\\youtube.html",
+    "sha256": "c213590778fae45745c42f2c860c65dba2c8f1aab349370b849216e1cc870a0e",
+    "bytes": 836533
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [
+    {
+      "code": "i18n/locale-fallback",
+      "severity": "warning",
+      "message": "meta.locale \"vi\" has no bundled catalog and no usable meta.translations; the Viewer chrome and <html lang> fall back to English.",
+      "subject": {
+        "diagramType": "workflow",
+        "path": "/meta/locale"
+      },
+      "evidence": {
+        "locale": "vi",
+        "bundledLocales": [
+          "en",
+          "zh-CN",
+          "zh-TW",
+          "es",
+          "ko",
+          "ar"
+        ]
+      },
+      "supportedFixes": [
+        "Supply meta.translations for this locale.",
+        "Use a bundled locale: en, zh-CN, zh-TW, es, ko, ar."
+      ]
+    }
+  ],
+  "diagnosticSummary": {
+    "total": 1,
+    "shown": 1,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\workflow-main-flows-20261119-150515\\youtube\\youtube.finalize.json",
+    "summaryReceipt": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\workflow-main-flows-20261119-150515\\youtube\\youtube.finalize-summary.json",
+    "browserCheckReceipt": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\workflow-main-flows-20261119-150515\\youtube\\youtube.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.2.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-11-19T04:47:23.885Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 7237,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

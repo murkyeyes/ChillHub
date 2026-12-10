@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "7dbf76b1-8767-4ad7-bf50-e58f80a6e787",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\workflow-main-flows-20261119-150515\\youtube\\candidate.json",
+  "output": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\workflow-main-flows-20261119-150515\\youtube\\youtube.html",
+  "specification": {
+    "sha256": "71ab7ed41a6f37fb3a5ba8624adde8616d34188f918344b3cdbc0a4922317082",
+    "bytes": 4746
+  },
+  "artifact": {
+    "sha256": "c213590778fae45745c42f2c860c65dba2c8f1aab349370b849216e1cc870a0e",
+    "bytes": 836533
+  }
+}

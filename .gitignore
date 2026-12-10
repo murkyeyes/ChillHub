@@ -1,0 +1,12 @@
+.tools/
+.dart_tool/
+.flutter-plugins-dependencies
+.packages
+build/
+android/.gradle/
+android/local.properties
+*.iml
+.idea/
+.huashu-design/
+# Locally exported APKs for submission; large binaries stay out of Git.
+dist/

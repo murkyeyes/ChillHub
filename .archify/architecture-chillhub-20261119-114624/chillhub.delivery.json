@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "1ca13635-1d90-4e68-b928-e6f4495ab2a0",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\architecture-chillhub-20261119-114624\\candidate.json",
+  "output": "D:\\HCMUT\\HCMUT_HK261\\MOBILE\\ChillHub\\.archify\\architecture-chillhub-20261119-114624\\chillhub.html",
+  "specification": {
+    "sha256": "cbb4abd22dfc2d4c8530a7b02c41a704485d26bbc10b4b016fd184116d4a2145",
+    "bytes": 9279
+  },
+  "artifact": {
+    "sha256": "71f5c38de599f702e2bd06e52a8e87b3f6dd3bc85460c33a7276167f1f5639e8",
+    "bytes": 854238
+  }
+}
